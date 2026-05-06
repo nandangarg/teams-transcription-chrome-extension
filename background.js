@@ -6,6 +6,7 @@ const TEAMS_ORIGINS = [
   'https://teams.microsoft.com',
   'https://teams.live.com',
   'https://teams.cloud.microsoft.com',
+  'https://teams.cloud.microsoft',
 ];
 
 // Also matches MCAS proxy URLs (*.mcas.ms) and Teams subdomains
@@ -49,6 +50,7 @@ chrome.runtime.onMessage.addListener((msg, _sender, sendResponse) => {
         ...TEAMS_ORIGINS.map(o => o + '/*'),
         'https://*.mcas.ms/*',
         'https://*.teams.microsoft.com/*',
+        'https://*.cloud.microsoft/*',
       ]});
       tab = teamsTabs[0] || null;
     }

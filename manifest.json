@@ -15,7 +15,8 @@
     "https://teams.live.com/*",
     "https://*.mcas.ms/*",
     "https://teams.cloud.microsoft.com/*",
-    "https://*.teams.microsoft.com/*"
+    "https://*.teams.microsoft.com/*",
+    "https://teams.cloud.microsoft/*"
   ],
   "content_scripts": [
     {
@@ -24,7 +25,9 @@
         "https://teams.live.com/*",
         "https://*.mcas.ms/*",
         "https://teams.cloud.microsoft.com/*",
-        "https://*.teams.microsoft.com/*"
+        "https://*.teams.microsoft.com/*",
+        "https://teams.cloud.microsoft/*"
+
       ],
       "js": ["content.js"],
       "run_at": "document_idle"
